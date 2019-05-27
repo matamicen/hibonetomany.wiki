@@ -8,3 +8,13 @@ POST  http://localhost:8080/social/users
     "fechanac": "1975-01-26"
    
 }
+
+POST http://localhost:8080/social/post
+
+{
+  
+    "idUser": 2,
+    "inputPost": {"title": "Iphone X - ¿Conviene? ", "review": "No es un equipo confiable, falla la bateria." }
+   
+   
+}
