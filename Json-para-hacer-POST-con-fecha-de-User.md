@@ -18,3 +18,15 @@ POST http://localhost:8080/social/post
    
    
 }
+
+
+POST http://localhost:8080/social/comment
+
+{
+  
+    "idUser": 4,
+    "idPost" : 8,
+    "comment": "Para mi Google!  " 
+   
+   
+}
